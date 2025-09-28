@@ -2,6 +2,11 @@
 
 BeatBot is a modern, interactive music sequencer built with Next.js, React, and Web Audio API. Create and play your own beats with this intuitive visual interface featuring multiple tracks, real-time playback, and sample-based audio synthesis.
 
+## 📸 Screenshots
+
+![BeatBot Interface](public/sequencer-screenshot.png)
+
+
 ## 🎵 Features
 
 - **Visual Sequencer Grid**: 10-track sequencer with 16-step timeline
@@ -93,12 +98,6 @@ The sequencer uses Web Audio API for precise timing and playback:
 - `npm run build` - Build for production
 - `npm start` - Start production server
 - `npm run lint` - Run ESLint
-
-## 📸 Screenshots
-
-![BeatBot Interface](public/sequencer-screenshot.png)
-
-*The intuitive grid-based interface allows for quick beat creation and experimentation.*
 
 ### Interface Elements
 
