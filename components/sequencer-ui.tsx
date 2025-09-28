@@ -141,7 +141,7 @@ export default function SequencerUI() {
 
   const ensureAudioContext = useCallback(async () => {
     if (audioCtxRef.current) return audioCtxRef.current
-    const AC = window.AudioContext || (window as any).webkitAudioContext
+    const AC = window.AudioContext || (window as typeof window & { webkitAudioContext: typeof AudioContext }).webkitAudioContext
     const ctx = new AC()
     audioCtxRef.current = ctx
     return ctx
